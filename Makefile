@@ -1,7 +1,9 @@
+
 obj-m += iot_sensor.o
 
 KDIR := /lib/modules/$(shell uname -r)/build
-PWD  := $(shell pwd)
+
+PWD := $(shell pwd)
 
 .PHONY: all clean dashboard
 
